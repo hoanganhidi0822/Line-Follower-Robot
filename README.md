@@ -17,6 +17,8 @@
 
 ---
 
+<p align="center"><img src="assets/line_follower_robot.jpg" width="78%" alt="The robot: infrared sensor bar at the front and an ultrasonic sensor on a servo"></p>
+
 ## TL;DR
 
 The robot follows a line at speed. When something blocks the way, it stops, scans left and right, drives around the obstacle on the freer side and returns to the line.
